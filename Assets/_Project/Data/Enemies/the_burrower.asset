@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c2f7bca168ec8c4d9f022c4a3329d5f, type: 3}
+  m_Name: the_burrower
+  m_EditorClassIdentifier: 
+  id: the_burrower
+  displayName: The Burrower
+  maxHp: 80
+  sprite: {fileID: 0}
+  intents:
+  - label: Tremor
+    effects:
+    - rid: 3584092404453998711
+  - label: Bite
+    effects:
+    - rid: 3584092404453998712
+  - label: Thrash
+    effects:
+    - rid: 3584092404453998713
+  - label: Bite
+    effects:
+    - rid: 3584092404453998714
+  references:
+    version: 2
+    RefIds:
+    - rid: 3584092404453998711
+      type: {class: ApplyStatus, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
+      data:
+        status: 0
+        stacks: 2
+        target: 0
+    - rid: 3584092404453998712
+      type: {class: DealDamage, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
+      data:
+        amount: 12
+        hits: 1
+    - rid: 3584092404453998713
+      type: {class: DealDamage, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
+      data:
+        amount: 5
+        hits: 2
+    - rid: 3584092404453998714
+      type: {class: DealDamage, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
+      data:
+        amount: 15
+        hits: 1

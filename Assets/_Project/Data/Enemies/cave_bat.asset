@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c2f7bca168ec8c4d9f022c4a3329d5f, type: 3}
+  m_Name: cave_bat
+  m_EditorClassIdentifier: 
+  id: cave_bat
+  displayName: Cave Bat
+  maxHp: 30
+  sprite: {fileID: 0}
+  intents:
+  - label: Bite
+    effects:
+    - rid: 3584092404453998703
+  - label: Bite
+    effects:
+    - rid: 3584092404453998704
+    - rid: 3584092404453998705
+  references:
+    version: 2
+    RefIds:
+    - rid: 3584092404453998703
+      type: {class: DealDamage, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
+      data:
+        amount: 7
+        hits: 1
+    - rid: 3584092404453998704
+      type: {class: DealDamage, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
+      data:
+        amount: 5
+        hits: 1
+    - rid: 3584092404453998705
+      type: {class: GainBlock, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
+      data:
+        amount: 5
