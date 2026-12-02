@@ -9,7 +9,7 @@
 /[Ll]ibrary/
 /[Tt]emp/
 /[Oo]bj/
-/[Bb]uild/
+# /Build/ is intentionally NOT ignored: the brief requires the Windows .exe in /Build.
 /[Bb]uilds/
 /[Ll]ogs/
 /[Uu]ser[Ss]ettings/
@@ -136,3 +136,15 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# IDE folders
+.idea/
+.vscode/
+
+# AI assistant files (local tooling, not part of the submission)
+.claude/
+CLAUDE.md
+
+# OS clutter
+Thumbs.db
+.DS_Store
