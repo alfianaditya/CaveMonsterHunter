@@ -7,7 +7,7 @@ using UnityEngine.UI;
 namespace DeepDelve.UI
 {
     /// <summary>
-    /// Root of the battle UI. Waits for <see cref="GameController.BattleStarted"/>, hands the battle to
+    /// Root of the battle UI. Waits for <see cref="RunManager.BattleStarted"/>, hands the battle to
     /// each child view, wires the End Turn button and shows a one-line message about what just happened.
     /// </summary>
     public class BattleScreen : MonoBehaviour
@@ -27,13 +27,13 @@ namespace DeepDelve.UI
         // Awake runs before GameController.Start, so we are subscribed before the first battle begins.
         private void Awake()
         {
-            game.BattleStarted += Bind;
+            game.Run.BattleStarted += Bind;
             endTurnButton.onClick.AddListener(() => battle?.EndTurn());
         }
 
         private void OnDestroy()
         {
-            game.BattleStarted -= Bind;
+            game.Run.BattleStarted -= Bind;
             Unbind();
         }
 
@@ -72,7 +72,7 @@ namespace DeepDelve.UI
             switch (state)
             {
                 case BattleState.PlayerTurn:
-                    messageText.text = $"{lastEnemyAction}Turn {battle.TurnNumber}: your move.";
+                    messageText.text = $"Depth {game.Run.Depth}/{game.Run.MaxDepth} | {lastEnemyAction}Turn {battle.TurnNumber}: your move.";
                     break;
                 case BattleState.Victory:
                     messageText.text = $"{battle.Enemy.Data.DisplayName} defeated!";

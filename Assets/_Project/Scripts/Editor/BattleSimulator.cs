@@ -12,9 +12,9 @@ using UnityEngine;
 namespace DeepDelve.EditorTools
 {
     /// <summary>
-    /// Plays a whole run with a simple auto-player (play the first affordable card until none are left)
-    /// and logs every step. Used to test the battle logic without UI and to sanity-check balance.
-    /// It only talks to the battle through its public commands and events, exactly like the UI will.
+    /// Plays a whole run with a simple auto-player (play the first affordable card until none are left,
+    /// take a random reward) and logs every step. Used to test the battle logic without UI and to sanity-check balance.
+    /// It only talks to the run and battle through their public commands and events, exactly like the UI will.
     /// </summary>
     public static class BattleSimulator
     {
@@ -34,35 +34,45 @@ namespace DeepDelve.EditorTools
 
             int seed = Environment.TickCount;
             var rng = new System.Random(seed);
-            List<CardInstance> runDeck = config.StartingDeck.Select(data => new CardInstance(data)).ToList();
-            int playerHp = config.PlayerMaxHp;
+            var run = new RunManager(config, rng);
 
-            for (int depth = 1; depth <= config.Stages.Count; depth++)
+            BattleStateMachine battle = null;
+            IReadOnlyList<CardData> reward = null;
+            bool ended = false;
+            var log = new StringBuilder();
+
+            run.BattleStarted += started =>
             {
-                var player = new Combatant("Miner", config.PlayerMaxHp, playerHp);
-                var enemy = new Enemy(config.Stages[depth - 1]);
-                var battle = new BattleStateMachine(player, enemy, new DeckManager(runDeck, rng),
-                    config.EnergyPerTurn, config.CardsPerTurn);
-
-                var log = new StringBuilder($"[Sim] Depth {depth}: {enemy.Data.DisplayName} (seed {seed})\n");
+                battle = started;
+                log.Clear().AppendLine($"[Sim] Depth {run.Depth}: {battle.Enemy.Data.DisplayName} (seed {seed})");
                 LogEvents(battle, log);
+            };
+            run.RewardOffered += choices => reward = choices;
+            run.RunEnded += won =>
+            {
+                ended = true;
+                Debug.Log($"[Sim] Run {(won ? "won" : "lost")} at depth {run.Depth}. " +
+                          $"HP {battle.Player.Hp}, damage dealt {run.TotalDamageDealt}, cards added {run.CardsAdded}.");
+            };
 
-                battle.Start();
-                while (battle.State == BattleState.PlayerTurn && battle.TurnNumber <= MaxTurnsPerBattle)
+            run.StartNewRun();
+            while (!ended)
+            {
+                while (!battle.IsOver && battle.TurnNumber <= MaxTurnsPerBattle)
                 {
                     AutoPlayTurn(battle);
                     battle.EndTurn();
                 }
                 Debug.Log(log.ToString());
 
-                if (battle.State != BattleState.Victory)
+                if (!battle.IsOver)
                 {
-                    Debug.Log($"[Sim] Run lost at depth {depth}.");
+                    Debug.LogWarning($"[Sim] Stopped: no winner after {MaxTurnsPerBattle} turns.");
                     return;
                 }
-                playerHp = player.Hp;
+                if (!ended)
+                    run.ChooseReward(reward[rng.Next(reward.Count)]);
             }
-            Debug.Log($"[Sim] Run won with {playerHp}/{config.PlayerMaxHp} HP left.");
         }
 
         private static void AutoPlayTurn(BattleStateMachine battle)
