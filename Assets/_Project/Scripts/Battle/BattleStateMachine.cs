@@ -20,6 +20,7 @@ namespace DeepDelve.Battle
         public bool IsOver => State == BattleState.Victory || State == BattleState.Defeat;
         public int TurnNumber { get; private set; }
         public int Energy { get; private set; }
+        public int EnergyPerTurn => energyPerTurn;
 
         public Combatant Player { get; }
         public Enemy Enemy { get; }
