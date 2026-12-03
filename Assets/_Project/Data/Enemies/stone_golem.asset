@@ -15,30 +15,31 @@ MonoBehaviour:
   id: stone_golem
   displayName: Stone Golem
   maxHp: 40
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: a4b3e9347e5b565449b8a7dcac731d23, type: 3}
+  background: {fileID: 21300000, guid: 09130e4d2c2fc3e4f94b77024bf1e510, type: 3}
   intents:
   - label: Harden
     effects:
-    - rid: 3584092404453998696
+    - rid: 3584092420701159568
   - label: Slam
     effects:
-    - rid: 3584092404453998697
+    - rid: 3584092420701159569
   - label: Punch
     effects:
-    - rid: 3584092404453998698
+    - rid: 3584092420701159570
   references:
     version: 2
     RefIds:
-    - rid: 3584092404453998696
+    - rid: 3584092420701159568
       type: {class: GainBlock, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
       data:
         amount: 10
-    - rid: 3584092404453998697
+    - rid: 3584092420701159569
       type: {class: DealDamage, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
       data:
         amount: 12
         hits: 1
-    - rid: 3584092404453998698
+    - rid: 3584092420701159570
       type: {class: DealDamage, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
       data:
         amount: 6

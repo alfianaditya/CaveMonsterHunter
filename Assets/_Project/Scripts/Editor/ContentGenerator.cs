@@ -53,7 +53,7 @@ namespace DeepDelve.EditorTools
 
             var stages = new List<EnemyData>
             {
-                CreateEnemy("cave_bat", "Cave Bat", 30,
+                CreateEnemy("cave_bat", "Cave Bat", 38,
                     new EnemyIntent("Bite", new DealDamage(7)),
                     new EnemyIntent("Bite", new DealDamage(5), new GainBlock(5))),
 

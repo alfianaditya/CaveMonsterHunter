@@ -18,6 +18,8 @@ namespace DeepDelve.Cards.Effects
             this.hits = hits;
         }
 
+        public override EffectKind Kind => EffectKind.Attack;
+
         public override void Execute(EffectContext ctx)
         {
             for (int i = 0; i < hits && !ctx.Target.IsDead; i++)

@@ -21,6 +21,8 @@ namespace DeepDelve.Cards.Effects
             this.bonusAmount = bonusAmount;
         }
 
+        public override EffectKind Kind => EffectKind.Attack;
+
         public override void Execute(EffectContext ctx)
         {
             int amount = ctx.Target.HasStatus(status) ? bonusAmount : normalAmount;

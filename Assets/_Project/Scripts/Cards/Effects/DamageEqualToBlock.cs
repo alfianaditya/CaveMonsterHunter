@@ -6,6 +6,8 @@ namespace DeepDelve.Cards.Effects
     [Serializable]
     public class DamageEqualToBlock : CardEffect
     {
+        public override EffectKind Kind => EffectKind.Attack;
+
         public override void Execute(EffectContext ctx) => ctx.Target.TakeDamage(ctx.Source.Block);
 
         public override string GetDescription(EffectContext ctx)

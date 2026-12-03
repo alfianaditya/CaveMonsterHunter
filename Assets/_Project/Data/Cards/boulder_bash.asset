@@ -16,10 +16,10 @@ MonoBehaviour:
   displayName: Boulder Bash
   cost: 1
   effects:
-  - rid: 3584092404453998692
+  - rid: 3584092420701159564
   references:
     version: 2
     RefIds:
-    - rid: 3584092404453998692
+    - rid: 3584092420701159564
       type: {class: DamageEqualToBlock, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
       data: 

@@ -16,11 +16,11 @@ MonoBehaviour:
   displayName: Read the Map
   cost: 1
   effects:
-  - rid: 3584092404453998694
+  - rid: 3584092420701159566
   references:
     version: 2
     RefIds:
-    - rid: 3584092404453998694
+    - rid: 3584092420701159566
       type: {class: DrawCards, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
       data:
         count: 2

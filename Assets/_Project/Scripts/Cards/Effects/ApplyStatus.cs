@@ -28,6 +28,8 @@ namespace DeepDelve.Cards.Effects
             this.target = target;
         }
 
+        public override EffectKind Kind => EffectKind.Status;
+
         public override void Execute(EffectContext ctx)
         {
             Combatant receiver = target == EffectTarget.Self ? ctx.Source : ctx.Target;

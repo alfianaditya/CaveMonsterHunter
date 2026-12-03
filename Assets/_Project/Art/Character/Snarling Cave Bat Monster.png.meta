@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: 41f57c05ebc677f44ac65b4a34f4e614
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3318506020765992734
+    second: Snarling Cave Bat Monster_0
+  - first:
+      213: -3837022302074919777
+    second: Snarling Cave Bat Monster_1
+  - first:
+      213: 6210258185755295628
+    second: Snarling Cave Bat Monster_2
+  - first:
+      213: 6937646769907786823
+    second: Snarling Cave Bat Monster_3
+  - first:
+      213: -2303317857597798089
+    second: Snarling Cave Bat Monster_4
+  - first:
+      213: 7178908711017881664
+    second: Snarling Cave Bat Monster_5
+  - first:
+      213: 5135988935899523819
+    second: Snarling Cave Bat Monster_6
+  - first:
+      213: -3049443504108168972
+    second: Snarling Cave Bat Monster_7
+  - first:
+      213: 4080827538819339045
+    second: Snarling Cave Bat Monster_8
+  - first:
+      213: 1072682418763504219
+    second: Snarling Cave Bat Monster_9
+  - first:
+      213: 5604197065198049811
+    second: Snarling Cave Bat Monster_10
+  - first:
+      213: -9151301432924463735
+    second: Snarling Cave Bat Monster_11
+  - first:
+      213: 1190918918984720134
+    second: Snarling Cave Bat Monster_12
+  - first:
+      213: 5997985739330772559
+    second: Snarling Cave Bat Monster_13
+  - first:
+      213: -1682203011667010976
+    second: Snarling Cave Bat Monster_14
+  - first:
+      213: 1723236156344058629
+    second: Snarling Cave Bat Monster_15
+  - first:
+      213: 6241341394777761870
+    second: Snarling Cave Bat Monster_16
+  - first:
+      213: 3089480162250050913
+    second: Snarling Cave Bat Monster_17
+  - first:
+      213: 5305505662951232785
+    second: Snarling Cave Bat Monster_18
+  - first:
+      213: 5102923863621331287
+    second: Snarling Cave Bat Monster_19
+  - first:
+      213: -6549933821716928697
+    second: Snarling Cave Bat Monster_20
+  - first:
+      213: 6472130997392980207
+    second: Snarling Cave Bat Monster_21
+  - first:
+      213: -4612891759845014985
+    second: Snarling Cave Bat Monster_22
+  - first:
+      213: -2115784616278074125
+    second: Snarling Cave Bat Monster_23
+  - first:
+      213: 3987483504054859532
+    second: Snarling Cave Bat Monster_24
+  - first:
+      213: 6223857426416954690
+    second: Snarling Cave Bat Monster_25
+  - first:
+      213: 5741059010852336699
+    second: Snarling Cave Bat Monster_26
+  - first:
+      213: 3562028019577082279
+    second: Snarling Cave Bat Monster_27
+  - first:
+      213: 6928596366005170073
+    second: Snarling Cave Bat Monster_28
+  - first:
+      213: 8851900898488584350
+    second: Snarling Cave Bat Monster_29
+  - first:
+      213: -4019389403479896823
+    second: Snarling Cave Bat Monster_30
+  - first:
+      213: -8907918565051691498
+    second: Snarling Cave Bat Monster_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1521
+        height: 1002
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1780c8c4a3bd0e20800000000000000
+      internalID: 3318506020765992734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_1
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 977
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94a291bb8820cac0800000000000000
+      internalID: -3837022302074919777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_2
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 965
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ff765aae44f2650800000000000000
+      internalID: 6210258185755295628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_3
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 952
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7446d71eaf8774060800000000000000
+      internalID: 6937646769907786823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_4
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 932
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739c11dac98f800e0800000000000000
+      internalID: -2303317857597798089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_5
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 912
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040ad2bef6b90a360800000000000000
+      internalID: 7178908711017881664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_6
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 939
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beaa0aeb9b2b64740800000000000000
+      internalID: 5135988935899523819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_7
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 935
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f892072a433ea5d0800000000000000
+      internalID: -3049443504108168972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_8
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 927
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52355f0860302a830800000000000000
+      internalID: 4080827538819339045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_9
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 921
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a943ff9fee2ee00800000000000000
+      internalID: 1072682418763504219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_10
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 911
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a9a6ad98b16cd40800000000000000
+      internalID: 5604197065198049811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_11
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 143
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d930a15db000180800000000000000
+      internalID: -9151301432924463735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_12
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 145
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f5062727ef68010800000000000000
+      internalID: 1190918918984720134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_13
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 102
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e5ba050402d3350800000000000000
+      internalID: 5997985739330772559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_14
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 97
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ade79064d97a8e0800000000000000
+      internalID: -1682203011667010976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_15
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 111
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5034ff2772a2ae710800000000000000
+      internalID: 1723236156344058629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_16
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 101
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e486ba53ee2bd9650800000000000000
+      internalID: 6241341394777761870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_17
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 97
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16dc78bb6d900ea20800000000000000
+      internalID: 3089480162250050913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_18
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 89
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115180a6a41f0a940800000000000000
+      internalID: 5305505662951232785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_19
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 79
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759630fa73a31d640800000000000000
+      internalID: 5102923863621331287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_20
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 77
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747ee3664e5f915a0800000000000000
+      internalID: -6549933821716928697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_21
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 49
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8376fe9d0a1d950800000000000000
+      internalID: 6472130997392980207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_22
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 31
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7328c137267bbffb0800000000000000
+      internalID: -4612891759845014985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_23
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 60
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc5285f91933a2e0800000000000000
+      internalID: -2115784616278074125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_24
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 49
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c077beece13665730800000000000000
+      internalID: 3987483504054859532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_25
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 31
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d624a9a559f5650800000000000000
+      internalID: 6223857426416954690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_26
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 26
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b34b860c0c65caf40800000000000000
+      internalID: 5741059010852336699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_27
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 47
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a151e28c9dde6130800000000000000
+      internalID: 3562028019577082279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_28
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 38
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99fecc38fa1572060800000000000000
+      internalID: 6928596366005170073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_29
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 15
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e988f51c7f448da70800000000000000
+      internalID: 8851900898488584350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_30
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 15
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d8c9712a24838c0800000000000000
+      internalID: -4019389403479896823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Snarling Cave Bat Monster_31
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 15
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e8cf1e247b06480800000000000000
+      internalID: -8907918565051691498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Snarling Cave Bat Monster_0: 3318506020765992734
+      Snarling Cave Bat Monster_1: -3837022302074919777
+      Snarling Cave Bat Monster_10: 5604197065198049811
+      Snarling Cave Bat Monster_11: -9151301432924463735
+      Snarling Cave Bat Monster_12: 1190918918984720134
+      Snarling Cave Bat Monster_13: 5997985739330772559
+      Snarling Cave Bat Monster_14: -1682203011667010976
+      Snarling Cave Bat Monster_15: 1723236156344058629
+      Snarling Cave Bat Monster_16: 6241341394777761870
+      Snarling Cave Bat Monster_17: 3089480162250050913
+      Snarling Cave Bat Monster_18: 5305505662951232785
+      Snarling Cave Bat Monster_19: 5102923863621331287
+      Snarling Cave Bat Monster_2: 6210258185755295628
+      Snarling Cave Bat Monster_20: -6549933821716928697
+      Snarling Cave Bat Monster_21: 6472130997392980207
+      Snarling Cave Bat Monster_22: -4612891759845014985
+      Snarling Cave Bat Monster_23: -2115784616278074125
+      Snarling Cave Bat Monster_24: 3987483504054859532
+      Snarling Cave Bat Monster_25: 6223857426416954690
+      Snarling Cave Bat Monster_26: 5741059010852336699
+      Snarling Cave Bat Monster_27: 3562028019577082279
+      Snarling Cave Bat Monster_28: 6928596366005170073
+      Snarling Cave Bat Monster_29: 8851900898488584350
+      Snarling Cave Bat Monster_3: 6937646769907786823
+      Snarling Cave Bat Monster_30: -4019389403479896823
+      Snarling Cave Bat Monster_31: -8907918565051691498
+      Snarling Cave Bat Monster_4: -2303317857597798089
+      Snarling Cave Bat Monster_5: 7178908711017881664
+      Snarling Cave Bat Monster_6: 5135988935899523819
+      Snarling Cave Bat Monster_7: -3049443504108168972
+      Snarling Cave Bat Monster_8: 4080827538819339045
+      Snarling Cave Bat Monster_9: 1072682418763504219
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

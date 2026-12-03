@@ -16,6 +16,8 @@ namespace DeepDelve.Cards.Effects
             this.amount = amount;
         }
 
+        public override EffectKind Kind => EffectKind.Block;
+
         public override void Execute(EffectContext ctx) => ctx.Source.GainBlock(amount);
 
         public override string GetDescription(EffectContext ctx) => $"Gain {amount} Block.";

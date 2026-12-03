@@ -16,11 +16,11 @@ MonoBehaviour:
   displayName: Scout Ahead
   cost: 0
   effects:
-  - rid: 3584092404453998693
+  - rid: 3584092420701159565
   references:
     version: 2
     RefIds:
-    - rid: 3584092404453998693
+    - rid: 3584092420701159565
       type: {class: DrawCards, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
       data:
         count: 1

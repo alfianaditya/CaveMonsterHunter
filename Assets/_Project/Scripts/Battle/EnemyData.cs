@@ -11,16 +11,19 @@ namespace DeepDelve.Battle
         [SerializeField] private string displayName;
         [SerializeField, Min(1)] private int maxHp = 1;
         [SerializeField] private Sprite sprite;
+        [Tooltip("Shown behind the battle while this enemy's stage is played.")]
+        [SerializeField] private Sprite background;
         [SerializeField] private List<EnemyIntent> intents = new List<EnemyIntent>();
 
         public string Id => id;
         public string DisplayName => displayName;
         public int MaxHp => maxHp;
         public Sprite Sprite => sprite;
+        public Sprite Background => background;
         public IReadOnlyList<EnemyIntent> Intents => intents;
 
 #if UNITY_EDITOR
-        /// <summary>Editor-only: used by the content generator. Leaves the sprite untouched.</summary>
+        /// <summary>Editor-only: used by the content generator. Leaves the sprites untouched.</summary>
         public void EditorSetup(string id, string displayName, int maxHp, List<EnemyIntent> intents)
         {
             this.id = id;

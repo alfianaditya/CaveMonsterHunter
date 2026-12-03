@@ -16,11 +16,11 @@ MonoBehaviour:
   displayName: Rock Wall
   cost: 2
   effects:
-  - rid: 3584092404453998715
+  - rid: 3584092420701159587
   references:
     version: 2
     RefIds:
-    - rid: 3584092404453998715
+    - rid: 3584092420701159587
       type: {class: GainBlock, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
       data:
         amount: 12

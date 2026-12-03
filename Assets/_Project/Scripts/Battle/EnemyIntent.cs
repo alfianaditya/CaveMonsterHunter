@@ -18,6 +18,9 @@ namespace DeepDelve.Battle
         public string Label => label;
         public IReadOnlyList<CardEffect> Effects => effects;
 
+        /// <summary>The first effect decides the category, so list the main effect first.</summary>
+        public EffectKind Kind => effects[0].Kind;
+
         public EnemyIntent() { } // required by Unity serialization
 
         public EnemyIntent(string label, params CardEffect[] effects)

@@ -16,11 +16,11 @@ MonoBehaviour:
   displayName: Chisel
   cost: 1
   effects:
-  - rid: 3584092404453998710
+  - rid: 3584092420701159582
   references:
     version: 2
     RefIds:
-    - rid: 3584092404453998710
+    - rid: 3584092420701159582
       type: {class: ApplyStatus, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
       data:
         status: 0

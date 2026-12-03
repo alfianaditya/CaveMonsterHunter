@@ -1,4 +1,5 @@
 using DeepDelve.Battle;
+using DeepDelve.Cards;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -13,6 +14,12 @@ namespace DeepDelve.UI
     {
         [SerializeField] private Image portrait;
         [SerializeField] private TMP_Text intentText;
+
+        [Header("Intent icon")]
+        [SerializeField] private Image intentIcon;
+        [SerializeField] private Sprite attackIcon;
+        [SerializeField] private Sprite blockIcon;
+        [SerializeField] private Sprite statusIcon;
 
         private BattleStateMachine battle;
 
@@ -44,6 +51,7 @@ namespace DeepDelve.UI
 
         private void Refresh()
         {
+            intentIcon.enabled = !battle.IsOver;
             if (battle.IsOver)
             {
                 intentText.text = "";
@@ -51,6 +59,17 @@ namespace DeepDelve.UI
             }
             EnemyIntent intent = battle.Enemy.CurrentIntent;
             intentText.text = $"Next: {intent.Label}\n{intent.GetDescription(battle.EnemyContext)}";
+            intentIcon.sprite = GetIcon(intent.Kind);
+        }
+
+        private Sprite GetIcon(EffectKind kind)
+        {
+            switch (kind)
+            {
+                case EffectKind.Attack: return attackIcon;
+                case EffectKind.Block: return blockIcon;
+                default: return statusIcon;
+            }
         }
     }
 }

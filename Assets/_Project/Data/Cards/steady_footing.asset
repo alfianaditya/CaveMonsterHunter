@@ -16,16 +16,16 @@ MonoBehaviour:
   displayName: Steady Footing
   cost: 1
   effects:
-  - rid: 3584092404453998707
-  - rid: 3584092404453998708
+  - rid: 3584092420701159579
+  - rid: 3584092420701159580
   references:
     version: 2
     RefIds:
-    - rid: 3584092404453998707
+    - rid: 3584092420701159579
       type: {class: GainBlock, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
       data:
         amount: 4
-    - rid: 3584092404453998708
+    - rid: 3584092420701159580
       type: {class: DrawCards, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
       data:
         count: 1

@@ -9,6 +9,8 @@ namespace DeepDelve.Cards
     [Serializable]
     public abstract class CardEffect
     {
+        public abstract EffectKind Kind { get; }
+
         public abstract void Execute(EffectContext ctx);
 
         /// <summary>

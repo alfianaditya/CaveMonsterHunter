@@ -16,17 +16,17 @@ MonoBehaviour:
   displayName: Dynamite
   cost: 2
   effects:
-  - rid: 3584092404453998700
-  - rid: 3584092404453998701
+  - rid: 3584092420701159572
+  - rid: 3584092420701159573
   references:
     version: 2
     RefIds:
-    - rid: 3584092404453998700
+    - rid: 3584092420701159572
       type: {class: DealDamage, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
       data:
         amount: 8
         hits: 1
-    - rid: 3584092404453998701
+    - rid: 3584092420701159573
       type: {class: ApplyStatus, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
       data:
         status: 0

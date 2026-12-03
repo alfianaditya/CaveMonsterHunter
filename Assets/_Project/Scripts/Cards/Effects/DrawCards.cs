@@ -16,6 +16,8 @@ namespace DeepDelve.Cards.Effects
             this.count = count;
         }
 
+        public override EffectKind Kind => EffectKind.Utility;
+
         public override void Execute(EffectContext ctx) => ctx.PlayerActions?.DrawCards(count);
 
         public override string GetDescription(EffectContext ctx) =>

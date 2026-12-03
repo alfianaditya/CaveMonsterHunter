@@ -16,11 +16,11 @@ MonoBehaviour:
   displayName: Ration
   cost: 0
   effects:
-  - rid: 3584092404453998706
+  - rid: 3584092420701159578
   references:
     version: 2
     RefIds:
-    - rid: 3584092404453998706
+    - rid: 3584092420701159578
       type: {class: GainEnergy, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
       data:
         amount: 1

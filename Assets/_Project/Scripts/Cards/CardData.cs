@@ -20,6 +20,9 @@ namespace DeepDelve.Cards
         public int Cost => cost;
         public IReadOnlyList<CardEffect> Effects => effects;
 
+        /// <summary>The first effect decides the category, so list the main effect first.</summary>
+        public EffectKind Kind => effects[0].Kind;
+
         /// <summary>Rules text generated from the effects, so text and behaviour can never disagree.</summary>
         public string GetDescription(EffectContext ctx) => EffectResolver.Describe(effects, ctx);
 

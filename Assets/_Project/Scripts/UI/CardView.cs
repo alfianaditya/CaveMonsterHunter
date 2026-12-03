@@ -18,6 +18,12 @@ namespace DeepDelve.UI
         [SerializeField] private TMP_Text descriptionText;
         [SerializeField, Range(0f, 1f)] private float disabledAlpha = 0.4f;
 
+        [Header("Frame colour by card kind")]
+        [SerializeField] private Color attackColor = new Color(0.80f, 0.25f, 0.25f);
+        [SerializeField] private Color blockColor = new Color(0.20f, 0.45f, 0.75f);
+        [SerializeField] private Color statusColor = new Color(0.50f, 0.30f, 0.75f);
+        [SerializeField] private Color utilityColor = new Color(0.20f, 0.55f, 0.35f);
+
         private Button button;
         private CanvasGroup canvasGroup;
 
@@ -38,8 +44,20 @@ namespace DeepDelve.UI
             nameText.text = card.DisplayName;
             descriptionText.text = card.GetDescription(ctx);
 
+            button.image.color = GetFrameColor(card.Kind);
             button.interactable = interactable;
             canvasGroup.alpha = interactable ? 1f : disabledAlpha;
+        }
+
+        private Color GetFrameColor(EffectKind kind)
+        {
+            switch (kind)
+            {
+                case EffectKind.Attack: return attackColor;
+                case EffectKind.Block: return blockColor;
+                case EffectKind.Status: return statusColor;
+                default: return utilityColor;
+            }
         }
     }
 }

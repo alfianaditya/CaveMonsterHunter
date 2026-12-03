@@ -9,7 +9,7 @@ namespace DeepDelve.Core
     /// </summary>
     public class Combatant
     {
-        private const int VulnerableDamagePercent = 150;
+        public const int VulnerableDamagePercent = 150;
 
         private readonly Dictionary<StatusType, int> statuses = new Dictionary<StatusType, int>();
 

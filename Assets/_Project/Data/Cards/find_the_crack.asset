@@ -16,11 +16,11 @@ MonoBehaviour:
   displayName: Find the Crack
   cost: 1
   effects:
-  - rid: 3584092404453998699
+  - rid: 3584092420701159571
   references:
     version: 2
     RefIds:
-    - rid: 3584092404453998699
+    - rid: 3584092420701159571
       type: {class: ConditionalDamage, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
       data:
         status: 0

@@ -16,11 +16,11 @@ MonoBehaviour:
   displayName: Quick Jabs
   cost: 1
   effects:
-  - rid: 3584092404453998716
+  - rid: 3584092420701159588
   references:
     version: 2
     RefIds:
-    - rid: 3584092404453998716
+    - rid: 3584092420701159588
       type: {class: DealDamage, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
       data:
         amount: 4

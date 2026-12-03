@@ -16,11 +16,11 @@ MonoBehaviour:
   displayName: Heavy Swing
   cost: 2
   effects:
-  - rid: 3584092404453998702
+  - rid: 3584092420701159574
   references:
     version: 2
     RefIds:
-    - rid: 3584092404453998702
+    - rid: 3584092420701159574
       type: {class: DealDamage, ns: DeepDelve.Cards.Effects, asm: DeepDelve.Gameplay}
       data:
         amount: 14
